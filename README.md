@@ -1,6 +1,8 @@
-# Alterra Automa — обновления
+# Alterra Automa
 
-Установка Alterra Automa.
+Установщик для Windows и APK для Android — в разделе Releases.
 
-Манифест обновлений:
-https://github.com/p4244439-del/alterra-updates/releases/latest/download/update.json
+Последняя версия:
+https://github.com/p4244439-del/alterra-updates/releases/latest
+
+Рядом с файлами лежит `SHA256SUMS.txt` с контрольными суммами.
