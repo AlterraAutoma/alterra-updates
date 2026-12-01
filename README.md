@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AlterraAutoma/alterra-updates/main/assets/logo.png" alt="Alterra Automa" width="112">
+  <img src="https://raw.githubusercontent.com/AlterraAutoma/alterra-updates/main/assets/logo-anim.gif" alt="Alterra Automa" width="112">
 </p>
 
 <h1 align="center">ALTERRA AUTOMA</h1>
@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/AlterraAutoma/alterra-updates/releases/latest">
-    <img src="https://raw.githubusercontent.com/AlterraAutoma/alterra-updates/main/assets/download-button-1.2a.png" alt="Скачать Alterra Automa" width="720">
+    <img src="https://raw.githubusercontent.com/AlterraAutoma/alterra-updates/main/assets/button-anim.gif" alt="Скачать Alterra Automa" width="720">
   </a>
 </p>
 
