@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AlterraAutoma/alterra-updates/releases/latest">
+  <a href="https://alterra-automa.pages.dev">
     <img src="https://raw.githubusercontent.com/AlterraAutoma/alterra-updates/main/assets/button-anim-v2.gif" alt="Скачать Alterra Automa" width="720">
   </a>
 </p>
